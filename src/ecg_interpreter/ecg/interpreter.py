@@ -1,7 +1,7 @@
 from ecg_interpreter.ecg.heart_rate_analyser import analyze_heart_rate
-from ecg_interpreter.ecg.validators import validate_dataset, validate_data
-from ecg_interpreter.models.ecg_data import ECGData, STSegment, Rhythm
-from ecg_interpreter.models.interpretation import Interpretation, Diagnosis, Urgency
+from ecg_interpreter.ecg.validators import validate_data, validate_dataset
+from ecg_interpreter.models.ecg_data import ECGData, Rhythm, STSegment
+from ecg_interpreter.models.interpretation import Diagnosis, Interpretation, Urgency
 
 
 def interpret_ecg(data: ECGData) -> Interpretation:

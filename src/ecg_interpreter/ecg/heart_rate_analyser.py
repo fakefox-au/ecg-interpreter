@@ -1,4 +1,4 @@
-from ecg_interpreter.consts.consts import LOW_HEART_RATE, HIGH_HEART_RATE
+from ecg_interpreter.consts.consts import HIGH_HEART_RATE, LOW_HEART_RATE
 from ecg_interpreter.ecg.validators import validate_dataset, validate_heart_rate
 from ecg_interpreter.models.ecg_data import ECGData
 from ecg_interpreter.models.interpretation import Diagnosis

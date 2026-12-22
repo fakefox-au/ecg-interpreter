@@ -1,6 +1,10 @@
-from ecg_interpreter.consts.consts import RISK_BY_URGENCY, RISK_BY_HEART_RATE, RISK_BY_DIAGNOSIS
+from ecg_interpreter.consts.consts import (
+    RISK_BY_DIAGNOSIS,
+    RISK_BY_HEART_RATE,
+    RISK_BY_URGENCY,
+)
 from ecg_interpreter.ecg.heart_rate_analyser import analyze_heart_rate
-from ecg_interpreter.ecg.interpreter import validate_data, interpret_ecg
+from ecg_interpreter.ecg.interpreter import interpret_ecg, validate_data
 from ecg_interpreter.ecg.validators import validate_heart_rate
 from ecg_interpreter.models.ecg_data import ECGData
 from ecg_interpreter.models.interpretation import Diagnosis
